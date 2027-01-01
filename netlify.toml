@@ -9,4 +9,4 @@
 # SPA-Fallback – wird durch die _redirects-Datei ergänzt 
 
 [build.environment]
-  NODE_VERSION = "18" 
+  NODE_VERSION = "20" 
